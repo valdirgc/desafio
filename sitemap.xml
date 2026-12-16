@@ -4,4 +4,52 @@
     <loc>https://diretasgeek.com.br/</loc>
     <changefreq>daily</changefreq>
   </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/dragon-ball/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/naruto/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/one-piece/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/harry-potter/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/marvel/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/star-wars/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/final-fantasy/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/magic/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/pokemon/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/sonic/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/the-witcher/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
 </urlset>
