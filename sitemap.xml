@@ -21,6 +21,10 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://diretasgeek.com.br/temas/ducktales/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://diretasgeek.com.br/temas/harry-potter/</loc>
     <changefreq>weekly</changefreq>
   </url>
@@ -66,6 +70,10 @@
   </url>
   <url>
     <loc>https://diretasgeek.com.br/temas/one-piece/imprimir/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/ducktales/imprimir/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
