@@ -108,4 +108,16 @@
     <loc>https://diretasgeek.com.br/temas/the-witcher/imprimir/</loc>
     <changefreq>weekly</changefreq>
   </url>
+  <url>
+    <loc>https://diretasgeek.com.br/como-jogar/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/sobre/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/privacidade/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
 </urlset>
