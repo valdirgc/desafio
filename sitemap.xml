@@ -53,6 +53,10 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
+    <loc>https://diretasgeek.com.br/temas/zelda/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://diretasgeek.com.br/temas/the-witcher/</loc>
     <changefreq>weekly</changefreq>
   </url>
@@ -102,6 +106,10 @@
   </url>
   <url>
     <loc>https://diretasgeek.com.br/temas/sonic/imprimir/</loc>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://diretasgeek.com.br/temas/zelda/imprimir/</loc>
     <changefreq>weekly</changefreq>
   </url>
   <url>
