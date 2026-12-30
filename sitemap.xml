@@ -5,6 +5,10 @@
     <changefreq>daily</changefreq>
   </url>
   <url>
+    <loc>https://diretasgeek.com.br/respostas/</loc>
+    <changefreq>daily</changefreq>
+  </url>
+  <url>
     <loc>https://diretasgeek.com.br/temas/</loc>
     <changefreq>weekly</changefreq>
   </url>
